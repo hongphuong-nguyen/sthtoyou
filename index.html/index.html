@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hi there, lovely 💛</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #fff7d6, #dffaf1, #ffe3ef);
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 500px;
+            padding: 38px 24px 30px;
+            background: rgba(255, 255, 255, 0.82);
+            border-radius: 26px;
+            text-align: center;
+            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+            backdrop-filter: blur(8px);
+        }
+
+        h1 {
+            color: #ff6fa9;
+            margin-bottom: 18px;
+            font-size: clamp(2rem, 4vw, 2.7rem);
+        }
+
+        p {
+            font-size: 20px;
+            color: #4d4d4d;
+            margin-bottom: 28px;
+            line-height: 1.5;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            border: none;
+            padding: 14px 30px;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        #yes {
+            background: linear-gradient(135deg, #ffb6d9, #ff7eb6);
+            color: white;
+        }
+
+        #no {
+            background: linear-gradient(135deg, #eaf7ff, #dff8ee);
+            color: #3d3d3d;
+            position: relative;
+        }
+
+        #message {
+            display: none;
+            margin-top: 26px;
+            font-size: 23px;
+            color: #ff5b9d;
+            font-weight: 700;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💛 Hi there, lovely 💛</h1>
+
+        <p>Would you like to get to know me better?</p>
+
+        <div class="buttons">
+            <button id="yes">Yes 💖</button>
+            <button id="no">No 😭</button>
+        </div>
+
+        <div id="message">
+            Yayyy! Thank you so much! 🥰💗
+        </div>
+
+    </div>
+
+    <script>
+        const noButton = document.getElementById("no");
+        const yesButton = document.getElementById("yes");
+        const message = document.getElementById("message");
+
+        noButton.addEventListener("mouseover", function() {
+            const x = Math.random() * 220 - 110;
+            const y = Math.random() * 140 - 70;
+            noButton.style.transform = `translate(${x}px, ${y}px)`;
+        });
+
+        yesButton.addEventListener("click", function() {
+            message.style.display = "block";
+            yesButton.style.display = "none";
+            noButton.style.display = "none";
+        });
+    </script>
+
+</body>
+</html>
